@@ -23,4 +23,6 @@ SkiffUI interacts with docker by converting graphical node data into commands fo
 [SkiffUI Website](https://gameplexsoftware.com/skiffui)
 
 # Beta UI
-<video src='https://user-images.githubusercontent.com/34868944/224881139-1548ec4b-c939-4480-854c-ad3d6c7d708d.mp4'></video>
+
+[](https://user-images.githubusercontent.com/34868944/225055963-4b0e39ee-4a7e-4b26-9ce6-e0b683246cb0.mp4)
+
